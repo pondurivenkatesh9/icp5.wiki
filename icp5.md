@@ -1,4 +1,4 @@
-## icp5
+## CAMERA AND LOCATION APP
 
 Venkatesh Ponduri
 
