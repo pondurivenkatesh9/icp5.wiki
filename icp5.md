@@ -12,6 +12,8 @@ Partner : Sushmanth Makkena
 
 class id : 18
 
+partner wiki link : https://github.com/sushmanthmakkena/ICP-5/wiki/ICP-5
+
 ***
 
 After running the code and selecting my android phone an app is deployed into my android device. Before connecting android device to PC we should make sure weather developer option are on or not. If not make developer option on and also allow USB debugging and  allow installation from USB. The following image shows the successful installation of app.
